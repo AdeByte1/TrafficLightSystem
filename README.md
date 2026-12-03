@@ -1,6 +1,6 @@
 <img width="959" height="473" alt="Screenshot 2026-10-03 202528" src="https://github.com/user-attachments/assets/a1e96f59-b003-4f96-9767-b8dd7332b7cd" />
 
-## Project 2: Traffic Light System
+## Traffic Light System
 
 **Objective:**
 Build a basic traffic light controller that cycles through RED, GREEN, and YELLOW LEDs using specific time delays, demonstrating the practical use of digital outputs, variable declaration, and the `loop()` function.
